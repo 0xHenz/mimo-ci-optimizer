@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "mimo-ci-optimizer"
+version = "0.1.0"
+description = "CI/CD pipeline optimization tool using MiMo reasoning to reduce build times, detect flaky tests, and improve deployment reliability"
+requires-python = ">=3.11"
+license = "MIT"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
